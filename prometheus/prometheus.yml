@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  # When running full stack: docker compose up -> backend service at backend:4000
+  # When running only infra: backend on host -> host.docker.internal:4000
+  - job_name: 'thethirdeye-api'
+    static_configs:
+      - targets: ['backend:4000', 'host.docker.internal:4000']
+    metrics_path: /metrics
+    scrape_interval: 30s

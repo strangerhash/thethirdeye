@@ -1,0 +1,28 @@
+# Development override: run backend and frontend with hot reload (source mounted)
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up
+# Backend and frontend will use dev commands and volume mounts; other services unchanged.
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ./backend/src:/app/src:ro
+    environment:
+      NODE_ENV: development
+    command: npm run dev
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ./frontend/src:/app/src
+      - ./frontend/public:/app/public
+      - /app/node_modules
+    environment:
+      NODE_ENV: development
+    command: npm run dev
+    depends_on:
+      - backend

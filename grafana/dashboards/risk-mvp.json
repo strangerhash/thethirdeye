@@ -1,0 +1,29 @@
+{
+  "title": "TheThirdEye Risk Dashboard MVP",
+  "uid": "thethirdeye-risk",
+  "panels": [
+    {
+      "id": 1,
+      "title": "Projects total",
+      "type": "stat",
+      "gridPos": { "h": 4, "w": 6, "x": 0, "y": 0 },
+      "targets": [{ "expr": "thethirdeye_projects_total", "refId": "A" }]
+    },
+    {
+      "id": 2,
+      "title": "Audits pending",
+      "type": "stat",
+      "gridPos": { "h": 4, "w": 6, "x": 6, "y": 0 },
+      "targets": [{ "expr": "thethirdeye_audits_pending", "refId": "A" }]
+    },
+    {
+      "id": 3,
+      "title": "Users",
+      "type": "stat",
+      "gridPos": { "h": 4, "w": 6, "x": 12, "y": 0 },
+      "targets": [{ "expr": "thethirdeye_users_total", "refId": "A" }]
+    }
+  ],
+  "schemaVersion": 38,
+  "version": 1
+}

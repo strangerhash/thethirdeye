@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #05070F;
+  --surface: #0B0F1E;
+  --surface2: #111827;
+  --border: rgba(255,255,255,0.06);
+  --accent: #00E5FF;
+  --accent2: #7C3AED;
+  --text: #F1F5F9;
+  --muted: #94A3B8;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}

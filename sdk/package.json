@@ -1,0 +1,9 @@
+{
+  "name": "@thethirdeye/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TheThirdEye API client for internal teams",
+  "main": "client.ts",
+  "types": "client.ts",
+  "scripts": {}
+}
